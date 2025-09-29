@@ -7,7 +7,7 @@ const scssFiles = 'styles/**/*.scss';
 const cssDest = 'styles/';
 
 const jsFiles = 'scripts/**/*.js';
-const jsDest = 'scripts/';
+const jsDest = 'js/';
 
 function compileSass() {
     return gulp.src(scssFiles)
@@ -17,8 +17,7 @@ function compileSass() {
 
 function compileJs() {
     return gulp.src(jsFiles)
-        .pipe(concat('main.js'))
-        .pipe(uglify())            
+        .pipe(concat('main.js'))            
         .pipe(gulp.dest(jsDest));  
 }
 
